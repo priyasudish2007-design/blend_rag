@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Searching and Sorting</title>
+</head>
+<body>
+<h1>Python Searching and Sorting</h1>
+
+<p>Searching and sorting are fundamental operations for working with lists.</p>
+
+<h2>Linear Search</h2>
+<p>A <code>linear search</code> checks each element in a list one by one until the target is found.</p>
+<pre><code class="language-python">
+def linear_search(arr, target):
+    for i in range(len(arr)):
+        if arr[i] == target:
+            return i
+    return -1
+
+my_list = [10, 20, 30, 40, 50]
+result = linear_search(my_list, 30)
+print(f"Index: {result}")
+</pre>
+<p><strong>Output:</strong> Index: 2</p>
+
+<h3>Assumptions and Expected Results</h3>
+<ul>
+  <li>The list is <em>unsorted</em>.</li>
+  <li>The target value <em>may or may not</em> be in the list.</li>
+  <li>If the target is not found, the function returns <code>-1</code>.</li>
+</ul>
+
+<h2>Binary Search</h2>
+<p>A <code>binary search</code> finds the position of a target value within a <em>sorted</em> list.</p>
+<pre><code class="language-python">
+def binary_search(arr, target):
+    low = 0
+    high = len(arr) - 1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+
+my_list = [10, 20, 30, 40, 50]
+result = binary_search(my_list, 30)
+print(f"Index: {result}")
+</pre>
+<p><strong>Output:</strong> Index: 2</p>
+
+<h3>Assumptions and Expected Results</h3>
+<ul>
+  <li>The list <em>must be sorted</em> before performing a binary search.</li>
+  <li>The target value <em>may or may not</em> be in the list.</li>
+  <li>If the target is not found, the function returns <code>-1</code>.</li>
+</ul>
+
+<h2>Built-in Sorting</h2>
+<pre><code class="language-python">
+my_list = [5, 2, 8, 1, 9]
+sorted_list = sorted(my_list)
+print(sorted_list)
+my_list.sort()
+print(my_list)
+</pre>
+<p><strong>Output:</strong> [1, 2, 5, 8, 9]</p>
+
+<h2>Bubble Sort</h2>
+<pre><code class="language-python">
+def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n - i - 1):
+            if arr[j] > arr[j + 1]:
+                arr[j], arr[j + 1] = arr[j + 1], arr[j]
+</pre>
+<p>Example:</p>
+<pre><code class="language-python">
+my_list = [5, 2, 8, 1, 9]
+bubble_sort(my_list)
+print(my_list)
+</pre>
+<p><strong>Output:</strong> [1, 2, 5, 8, 9]</p>
+
+<h2>Time Complexity</h2>
+<ul>
+  <li><strong>Linear Search:</strong> O(n)</li>
+  <li><strong>Binary Search:</strong> O(log n)</li>
+  <li><strong>Bubble Sort:</strong> O(n<sup>2</sup>)</li>
+  <li><strong>Built-in Sort (sorted() or .sort()):</strong> O(n log n)</li>
+</ul>
+
+<h3>Comparisons</h3>
+<ul>
+  <li><strong>O(n)</strong>: Linear time — time grows linearly with input size.</li>
+  <li><strong>O(log n)</strong>: Logarithmic time — very efficient for large lists.</li>
+  <li><strong>O(n<sup>2</sup>)</strong>: Quadratic time — slow for large lists.</li>
+</ul>
+</body>
+</html>'
+
+with open('C:\\Users\\rkpea\\Downloads\\Blend_Reconstructed_Starter\\Blend_Reconstructed\\knowledge_base\\python_searching_sorting.html', 'w', encoding='utf-8') as f:
+    f.write(html_content_1)
+print('Created python_searching_sorting.html')
+PY

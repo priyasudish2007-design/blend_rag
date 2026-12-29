@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Exception Handling</title>
+</head>
+<body>
+<h1>Python Exception Handling</h1>
+
+<p>Exception handling is used to handle runtime errors so the program can continue running.</p>
+
+<h2>try and except</h2>
+<p>The <code>try</code> block lets you test a block of code for errors. The <code>except</code> block runs if an error occurs.</p>
+<pre><code class="language-python">
+try:
+    x = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+</code></pre>
+<p><strong>Output:</strong> <code>Cannot divide by zero</code></p>
+
+<h2>Catching Specific Exceptions</h2>
+<pre><code class="language-python">
+try:
+    x = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+</code></pre>
+<p><strong>Output:</strong> <code>Cannot divide by zero</code></p>
+
+<h2>The <code>else</code> Block</h2>
+<p>The <code>else</code> block runs only if no exception was raised in the <code>try</code> block.</p>
+<pre><code class="language-python">
+try:
+    x = 10 / 1
+except ValueError:
+    print("Value error")
+else:
+    print("No error occurred")
+</code></pre>
+<p><strong>Output:</strong> <code>No error occurred</code></p>
+
+<h2>The <code>finally</code> Block</h2>
+<p>The <code>finally</code> block always runs, whether or not an exception occurred.</p>
+<pre><code class="language-python">
+try:
+    x = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+finally:
+    print("This always runs")
+</code></pre>
+<p><strong>Output:</strong> <code>Cannot divide by zero</code><br><code>This always runs</code></p>
+
+<h2>Raising Exceptions</h2>
+<pre><code class="language-python">
+def check_age(age):
+    if age < 0:
+        raise ValueError("Age cannot be negative")
+    return "Age is valid"
+
+print(check_age(20))
+</code></pre>
+<p><strong>Output:</strong> <code>Age is valid</code></p>
+<p>Calling <code>check_age(-1)</code> raises <code>ValueError</code> with message "Age cannot be negative".</p>
+
+<h2>Custom Exceptions</h2>
+<pre><code class="language-python">
+class custom_error(Exception):
+    pass
+
+try:
+    raise custom_error("This is a custom error")
+except custom_error as e:
+    print(e)
+</code></pre>
+<p><strong>Output:</strong> <code>This is a custom error</code></p>
+
+<h2>Key Terminology</h2>
+<ul>
+  <li><strong>try:</strong> A block of code where errors are tested for.</li>
+  <li><strong>except:</strong> A block of code that runs if an error occurs.</li>
+  <li><strong>else:</strong> A block that runs only if no exception occurred.</li>
+  <li><strong>finally:</strong> A block of code that runs regardless of whether an error occurred.</li>
+  <li><strong>raise:</strong> Used to raise an exception.</li>
+</ul>
+
+<h3>Best Practice</h3>
+<p>Broad exception handling (catching <code>Exception</code> or <code>BaseException</code>) should be avoided because it can hide serious errors and make debugging difficult.</p>
+</body>
+</html>

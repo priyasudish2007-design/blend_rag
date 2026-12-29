@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Lists and Dictionaries</title>
+</head>
+<body>
+<h1>Python Lists and Dictionaries</h1>
+
+<p>Lists and dictionaries are used to store collections of items.</p>
+
+<h2>Lists</h2>
+<p>A <code>list</code> is an ordered collection of items.</p>
+<pre><code class="language-python">
+my_list = [1, 2, 3]
+</pre>
+<p><strong>Output:</strong> A list with three elements: 1, 2, 3.</p>
+
+<h3>Indexing and Accessing Values</h3>
+<p>Elements in a list can be accessed by their index number.</p>
+<pre><code class="language-python">
+my_list = [1, 2, 3]
+print(my_list[0])
+</pre>
+<p><strong>Output:</strong> 1</p>
+
+<h3>Mutability</h3>
+<p>Lists are <em>mutable</em>, meaning their contents can be changed.</p>
+<pre><code class="language-python">
+my_list = [1, 2, 3]
+my_list[1] = 5
+print(my_list)
+</pre>
+<p><strong>Output:</strong> [1, 5, 3]</p>
+
+<h3>Common List Methods</h3>
+<pre><code class="language-python">
+my_list = [1, 2, 3]
+my_list.append(4)
+print(my_list)
+</pre>
+<p><strong>Output:</strong> [1, 2, 3, 4]</p>
+<pre><code class="language-python">
+my_list = [1, 2, 3, 4]
+my_list.pop()
+print(my_list)
+</pre>
+<p><strong>Output:</strong> [1, 2, 3]</p>
+<pre><code class="language-python">
+my_list = [3, 1, 2]
+my_list.sort()
+print(my_list)
+</pre>
+<p><strong>Output:</strong> [1, 2, 3]</p>
+
+<h2>Dictionaries</h2>
+<p>A <code>dict</code> is an unordered collection of key-value pairs.</p>
+<pre><code class="language-python">
+my_dict = {"name": "Alice", "age": 30}
+</pre>
+<p><strong>Output:</strong> A dictionary with two key-value pairs.</p>
+
+<h3>Accessing Dictionary Values</h3>
+<pre><code class="language-python">
+my_dict = {"name": "Alice", "age": 30}
+print(my_dict["name"])
+</pre>
+<p><strong>Output:</strong> Alice</p>
+
+<h3>Dictionary Methods</h3>
+<pre><code class="language-python">
+my_dict = {"name": "Alice", "age": 30}
+print(my_dict.get("name"))
+</pre>
+<p><strong>Output:</strong> Alice</p>
+<pre><code class="language-python">
+my_dict = {"name": "Alice", "age": 30}
+print(my_dict.keys())
+</pre>
+<p><strong>Output:</strong> dict_keys(['name', 'age'])</p>
+<pre><code class="language-python">
+my_dict = {"name": "Alice", "age": 30}
+print(my_dict.values())
+</pre>
+<p><strong>Output:</strong> dict_values(['Alice', 30])</p>
+
+<h3>Iterating Over Collections</h3>
+<pre><code class="language-python">
+my_list = [1, 2, 3]
+for item in my_list:
+    print(item)
+</pre>
+<p><strong>Output:</strong> 1 2 3</p>
+<pre><code class="language-python">
+my_dict = {"name": "Alice", "age": 30}
+for key in my_dict:
+    print(key, my_dict[key])
+</pre>
+<p><strong>Output:</strong> name Alice age 30</p>
+
+<h3>Key Terminology</h3>
+<ul>
+  <li><strong>List:</strong> An ordered collection of items.</li>
+  <li><strong>Dictionary:</strong> An unordered collection of key-value pairs.</li>
+  <li><strong>Mutable:</strong> Able to be changed.</li>
+  <li><strong>Key:</strong> The identifier for a value in a dictionary.</li>
+  <li><strong>Value:</strong> The data associated with a key.</li>
+</ul>
+</body>
+</html>'
+
+with open('C:\\Users\\rkpea\\Downloads\\Blend_Reconstructed_Starter\\Blend_Reconstructed\\knowledge_base\\python_lists_dictionaries.html', 'w', encoding='utf-8') as f:
+    f.write(html_content_1)
+print('Created python_lists_dictionaries.html')

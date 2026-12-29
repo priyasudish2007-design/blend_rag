@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Recursion</title>
+</head>
+<body>
+<h1>Python Recursion</h1>
+
+<p>Recursion is a programming technique where a function calls itself to solve a problem by breaking it into smaller subproblems.</p>
+
+<h2>What Is Recursion?</h2>
+<p>A recursive function has two essential parts:</p>
+<ul>
+  <li><strong>Base case:</strong> The condition that stops the recursion.</li>
+  <li><strong>Recursive case:</strong> The part where the function calls itself with a smaller input.</li>
+</ul>
+
+<h2>How Recursive Functions Work</h2>
+<p>Each recursive call creates a new stack frame. The function keeps calling itself until the base case is reached, then results unwind back up the call stack.</p>
+
+<h2>Factorial Example</h2>
+<pre><code class="language-python">
+def factorial(n):
+    if n == 0:
+        return 1
+    return n * factorial(n - 1)
+
+print(factorial(5))
+</code></pre>
+<p><strong>Output:</strong> <code>120</code></p>
+<p>Step-by-step: factorial(5) = 5 * factorial(4) = 5 * 4 * factorial(3) ... = 5*4*3*2*1 = 120.</p>
+
+<h3>Recursion Tree (factorial(3))</h3>
+<pre><code class="language-python">
+# factorial(3)
+#   3 * factorial(2)
+#         2 * factorial(1)
+#               1 * factorial(0)
+#                     1  (base case)
+</code></pre>
+
+<h2>Fibonacci Recursion</h2>
+<pre><code class="language-python">
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+print(fibonacci(6))
+</code></pre>
+<p><strong>Output:</strong> <code>8</code></p>
+
+<h2>Recursive Sum of Numbers</h2>
+<pre><code class="language-python">
+def recursive_sum(n):
+    if n == 0:
+        return 0
+    return n + recursive_sum(n - 1)
+
+print(recursive_sum(5))
+</code></pre>
+<p><strong>Output:</strong> <code>15</code></p>
+
+<h2>Recursion vs Iteration</h2>
+<p>Many recursive problems can be solved with loops (iteration). Recursion is often clearer for tree/graph traversal and divide-and-conquer; iteration is usually more memory-efficient.</p>
+
+<h2>Python Recursion Depth and RecursionError</h2>
+<p>Python has a default recursion limit (commonly 1000). Exceeding it raises <code>RecursionError</code>. Do not routinely increase the limit with <code>sys.setrecursionlimit</code>; instead prefer iterative solutions or restructure the algorithm.</p>
+<p>Python does NOT optimize tail recursion, so deep recursion can still consume stack space even when written in tail-recursive form.</p>
+
+<h2>Common Beginner Mistakes</h2>
+<ul>
+  <li>Forgetting the base case (infinite recursion).</li>
+  <li>Not reducing the problem toward the base case.</li>
+  <li>Expecting tail-call optimization that Python does not provide.</li>
+</ul>
+
+<h2>Practical Applications</h2>
+<ul>
+  <li>Tree and graph traversal.</li>
+  <li>Divide-and-conquer algorithms (merge sort, quick sort).</li>
+  <li>Parsing nested structures.</li>
+</ul>
+
+<h2>Exercises with Solutions</h2>
+<h3>Exercise 1: Count down</h3>
+<pre><code class="language-python">
+def countdown(n):
+    if n < 0:
+        return
+    print(n)
+    countdown(n - 1)
+
+countdown(3)
+</code></pre>
+<p><strong>Output:</strong> <code>3</code><br><code>2</code><br><code>1</code><br><code>0</code></p>
+
+<h3>Exercise 2: Sum of a list</h3>
+<pre><code class="language-python">
+def sum_list(items):
+    if not items:
+        return 0
+    return items[0] + sum_list(items[1:])
+
+print(sum_list([1, 2, 3, 4]))
+</code></pre>
+<p><strong>Output:</strong> <code>10</code></p>
+
+<h2>Key Terminology</h2>
+<ul>
+  <li><strong>Base case:</strong> The stopping condition of recursion.</li>
+  <li><strong>Recursive case:</strong> The self-calling part.</li>
+  <li><strong>Call stack:</strong> The stack of function calls.</li>
+  <li><strong>RecursionError:</strong> Raised when recursion depth is exceeded.</li>
+</ul>
+</body>
+</html>

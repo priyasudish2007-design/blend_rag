@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Functions</title>
+</head>
+<body>
+<h1>Python Functions</h1>
+
+<p>Functions are reusable blocks of code that perform a specific task.</p>
+
+<h2>Function Definitions</h2>
+<p>A function is defined using the <code>def</code> keyword, followed by a name and parentheses.</p>
+
+<h3>Function Definition</h3>
+<pre><code class="language-python">
+def greet(name):
+    return "Hello, " + name + "!"
+</pre>
+<p><strong>Output:</strong> <code>greet("Alice")</code> returns <code>"Hello, Alice!"</code>.</p>
+
+<h3>Parameters and Arguments</h3>
+<p>Functions can accept <em>parameters</em> (variables passed into the function) and <em>arguments</em> (the actual values passed when calling the function).</p>
+
+<h3>Positional and Keyword Arguments</h3>
+<p>Functions can accept positional arguments (position matters) and keyword arguments (specified by name).</p>
+<pre><code class="language-python">
+def greet(name, greeting="Hello"):
+    return "Hello, " + name + "!"
+</pre>
+<p><strong>Output:</strong> <code>greet("Alice")</code> returns <code>"Hello, Alice!"</code>, and <code>greet("Alice", "Hi")</code> returns <code>"Hi, Alice!"</code>.</p>
+
+<h3>Default Parameters</h3>
+<p>Default parameter values are used when no argument is provided for that parameter.</p>
+<pre><code class="language-python">
+def power(base, exponent=2):
+    result = base ** exponent
+    return result
+</pre>
+<p><strong>Output:</strong> <code>power(5)</code> returns <code>25</code> (since 5<sup>2</sup> = 25), and <code>power(5, 3)</code> returns <code>125</code>.</p>
+
+<h3>Local Scope and Variable Lifetime</h3>
+<p>Variables defined inside a function are local to that function and cannot be accessed from outside.</p>
+<pre><code class="language-python">
+def outside():
+    x = "local"
+    return x
+</pre>
+<p><strong>Output:</strong> <code>local</code></p>
+
+<h3>Keyword Arguments</h3>
+<p>Keyword arguments allow you to specify which argument you're passing by using the parameter name.</p>
+<pre><code class="language-python">
+def describe_pet(animal, owner):
+    return "I have a " + animal + " named " + owner + "."
+</pre>
+<p><strong>Output:</strong> <code>describe_pet(animal="dog", owner="Alice")</code> returns <code>"I have a dog named Alice."</code>.</p>
+
+<h3>Key Terminology</h3>
+<ul>
+  <li><strong>Function:</strong> A reusable block of code.</li>
+  <li><strong>Parameter:</strong> A variable listed inside the parentheses in the function definition.</li>
+  <li><strong>Argument:</strong> The value passed to a function when it is called.</li>
+  <li><strong>Return Value:</strong> The value produced by a <code>return</code> statement.</li>
+</ul>
+</body>
+</html>'
+
+with open('C:\\Users\\rkpea\\Downloads\\Blend_Reconstructed_Starter\\Blend_Reconstructed\\knowledge_base\\python_functions.html', 'w', encoding='utf-8') as f:
+    f.write(html_content_1)
+print('Created python_functions.html')

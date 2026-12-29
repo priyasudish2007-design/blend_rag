@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Classes and Objects</title>
+</head>
+<body>
+<h1>Python Classes and Objects</h1>
+
+<p>Classes are the blueprint for creating objects (instances) in object-oriented programming.</p>
+
+<h2>Class Definitions</h2>
+<p>A class is defined using the <code>class</code> keyword.</p>
+<pre><code class="language-python">
+class Dog:
+    pass
+</pre>
+<p><strong>Output:</strong> A <code>Dog</code> class is defined.</p>
+
+<h3><code>__init__()</code> and <code>self</code></h3>
+<p>The <code>__init__()</code> method is called when an object is created, and <code>self</code> refers to the instance.</p>
+<pre><code class="language-python">
+class Dog:
+    def __init__(self, name):
+        self.name = name
+</pre>
+<p><strong>Output:</strong> A <code>Dog</code> object is created with a <code>name</code> attribute.</p>
+
+<h3>Creating Objects</h3>
+<pre><code class="language-python">
+my_dog = Dog("Buddy")
+</pre>
+<p><strong>Output:</strong> A <code>Dog</code> object <code>my_dog</code> is created with <code>name="Buddy"</code>.</p>
+
+<h3>Instance Attributes and Methods</h3>
+<p>Attributes are data associated with an object, and methods are functions associated with an object.</p>
+<pre><code class="language-python">
+class Dog:
+    def __init__(self, name):
+        self.name = name
+
+    def bark(self):
+        return "Woof!"
+</pre>
+<p><strong>Output:</strong> <code>my_dog.bark()</code> returns <code>"Woof!"</code>.</p>
+
+<h3>Basic Inheritance</h3>
+<p>A class can inherit attributes and methods from another class.</p>
+<pre><code class="language-python">
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):
+        return "Animal sound"
+
+class Dog(Animal):
+    def bark(self):
+        return "Woof!"
+</pre>
+<p><strong>Output:</strong> <code>my_dog = Dog("Buddy")</code>, <code>my_dog.speak()</code> returns <code>"Animal sound"</code>, and <code>my_dog.bark()</code> returns <code>"Woof!"</code>.</p>
+
+<h3>Key Terminology</h3>
+<ul>
+  <li><strong>Class:</strong> A blueprint for creating objects.</li>
+  <li><strong>Instance:</strong> An object created from a class.</li>
+  <li><strong>Attribute:</strong> A data element associated with an object.</li>
+  <li><strong>Method:</strong> A function associated with an object.</li>
+  <li><strong>Inheritance:</strong> A class inheriting attributes and methods from another class.</li>
+  <li><strong>Parent Class:</strong> The class being inherited from.</li>
+  <li><strong>Child Class:</strong> The class that inherits from another class.</li>
+</ul>
+
+<h3>Connections to Other Topics</h3>
+<p>Classes use functions (methods) to define behavior, exception handling to manage errors, and file handling to persist object data.</p>
+</body>
+</html>'
+
+with open('C:\\Users\\rkpea\\Downloads\\Blend_Reconstructed_Starter\\Blend_Reconstructed\\knowledge_base\\python_classes_objects.html', 'w', encoding='utf-8') as f:
+    f.write(html_content_1)
+print('Created python_classes_objects.html')
+PY

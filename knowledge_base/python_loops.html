@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Loops</title>
+</head>
+<body>
+<h1>Python Loops</h1>
+
+<p>Loops are used to execute a block of code repeatedly based on a condition.</p>
+
+<h2>for Loops</h2>
+<p>A <code>for</code> loop iterates over a sequence (like a list, tuple, or string) or other iterable objects.</p>
+
+<h3>Using <code>range()</code></h3>
+<p>The <code>range()</code> function generates a sequence of numbers. It can take one, two, or three arguments:</p>
+<ul>
+  <li><code>range(n)</code>: generates numbers from 0 to <code>n-1</code></li>
+  <li><code>range(start, stop)</code>: generates numbers from <code>start</code> to <code>stop-1</code></li>
+  <li><code>range(start, stop, step)</code>: generates numbers from <code>start</code> to <code>stop-1</code> with a step of <code>step</code></li>
+</ul>
+
+<p>Example: Printing numbers from 0 to 4:</p>
+<pre><code class="language-python">for i in range(5):
+    print(i)
+</pre>
+<p><strong>Output:</strong> 0 1 2 3 4</p>
+
+<h3>While Loops</h3>
+<p>A <code>while</code> loop will repeat as long as its condition is <code>True</code>.</p>
+<pre><code class="language-python">count = 0
+while count &lt; 5:
+    print(count)
+    count += 1
+</pre>
+<p><strong>Output:</strong> 0 1 2 3 4</p>
+
+<h3>Loop Control</h3>
+<p>The <code>break</code> statement terminates the loop, while <code>continue</code> skips to the next iteration.</p>
+<pre><code class="language-python">for i in range(10):
+    if i % 2 == 0:
+        continue
+    print(i)
+</pre>
+<p><strong>Output:</strong> 1 3 5 7 9</p>
+
+<h3>Iterating Over Collections</h3>
+<pre><code class="language-python">fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    print(fruit)
+</pre>
+<p><strong>Output:</strong> apple banana cherry</p>
+
+<h3>Key Terminology</h3>
+<ul>
+  <li><strong>Iteration:</strong> The process of executing a block of code repeatedly.</li>
+  <li><strong>Iterator:</strong> An object that returns one element at a time from a collection.</li>
+  <li><strong>Iterable:</strong> A collection of items that can be iterated over.</li>
+  <li><strong>Infinite Loop:</strong> A loop whose condition never becomes <code>False</code>.</li>
+</ul>
+
+<h3>Connections to Other Topics</h3>
+<p>Loops are frequently used with functions to process data, with exception handling to manage errors within loops, and with file handling to read lines from a file one by one.</p>
+</body>
+</html>'
+
+with open(r'C:\Users\rkpea\Downloads\Blend_Reconstructed_Starter\Blend_Reconstructed\knowledge_base\python_loops.html', 'w', encoding='utf-8') as f:
+    f.write(html_content_1)
+print('Created python_loops.html')
