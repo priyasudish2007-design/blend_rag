@@ -13,3 +13,5 @@ knowledge_base/*
 *.pt
 *.pth
 *.bin
+
+.claude/
